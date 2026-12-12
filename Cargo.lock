@@ -99,7 +99,7 @@ checksum = "2a4385e2e34eb35d6b3efe798b9eb88096925d87726c0798709bf56d9ed84af3"
 
 [[package]]
 name = "app"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "anyhow",
  "bk-agent",
@@ -465,7 +465,7 @@ dependencies = [
 
 [[package]]
 name = "bk-agent"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "anyhow",
  "async-openai",
@@ -486,7 +486,7 @@ dependencies = [
 
 [[package]]
 name = "bk-core"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "base64 0.22.1",
  "bytes",
@@ -504,7 +504,7 @@ dependencies = [
 
 [[package]]
 name = "bk-engine"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "anyhow",
  "bk-core",
@@ -520,7 +520,7 @@ dependencies = [
 
 [[package]]
 name = "bk-events"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "bk-core",
  "serde",
@@ -533,7 +533,7 @@ dependencies = [
 
 [[package]]
 name = "bk-mcp"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "anyhow",
  "bk-core",
@@ -553,7 +553,7 @@ dependencies = [
 
 [[package]]
 name = "bk-proxy"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "anyhow",
  "async-stream",
@@ -633,7 +633,7 @@ dependencies = [
 
 [[package]]
 name = "bk-store"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "bk-core",
  "chrono",
@@ -852,9 +852,9 @@ dependencies = [
 
 [[package]]
 name = "chrono"
-version = "0.4.45"
+version = "0.4.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327"
+checksum = "5431821880927e54cba8ee9780c01a498b96e7ae3e8fc9916bdd85c073c1e8cb"
 dependencies = [
  "iana-time-zone",
  "js-sys",
